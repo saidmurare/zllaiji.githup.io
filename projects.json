@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Zellij badrum",
+    "image": "bilder/zellij1.webp",
+    "description": "Marockansk mosaik i lyxbadrum"
+  },
+  {
+    "title": "Tadelakt kök",
+    "image": "bilder/tadelakt1.webp",
+    "description": "Traditionell tadelakt på köksvägg"
+  }
+]
+[
+  {
+    "title": "Zellij Badrum",
+    "category": "Zellij",
+    "before": "bilder/before1.jpg",
+    "after": "bilder/after1.jpg",
+    "description": "Marockansk mosaik i lyxbadrum"
+  },
+  {
+    "title": "Tadelakt Kök",
+    "category": "Tadelakt",
+    "before": "bilder/before2.jpg",
+    "after": "bilder/after2.jpg",
+    "description": "Traditionell tadelakt på köksvägg"
+  },
+  {
+    "title": "Zellij Hall",
+    "category": "Zellij",
+    "before": "bilder/before3.jpg",
+    "after": "bilder/after3.jpg",
+    "description": "Lyxig entré med marockansk design"
+  },
+  {
+    "title": "Badrum Deluxe",
+    "category": "Badrum",
+    "before": "bilder/before4.jpg",
+    "after": "bilder/after4.jpg",
+    "description": "Exklusivt marockanskt badrum"
+  }
+]

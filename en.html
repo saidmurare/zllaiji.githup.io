@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moroccan Craftsmanship</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<body>
+
+<header class="navbar">
+  <nav>
+    <a href="index.html">🇸🇪</a>
+    <a href="en.html">🇬🇧</a>
+    <a href="ar.html">🇸🇦</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Luxury Moroccan Craftsmanship</h1>
+</section>
+
+<section class="contact">
+  <a href="contact.html" class="btn">Contact</a>
+</section>
+
+</body>
+</html>
+<script>
+fetch('projects.json')
+  .then(res => res.json())
+  .then(data => {
+    const container = document.getElementById('projectsContainer');
+    data.forEach(project => {
+      const div = document.createElement('div');
+      div.className = 'project-card';
+      div.innerHTML = `
+        <img src="${project.image}" alt="${project.title}">
+        <h3>${project.title}</h3>
+        <p>${project.description}</p>
+      `;
+      container.appendChild(div);
+    });
+  });
+</script>

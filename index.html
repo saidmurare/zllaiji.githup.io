@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Said Q Ronfli – ULTRA+ PRO Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">Said Q Ronfli</div>
+  <nav>
+    <a href="#" class="lang-btn active" data-lang="sv">🇸🇪</a>
+    <a href="#" class="lang-btn" data-lang="en">🇬🇧</a>
+    <a href="#" class="lang-btn" data-lang="ar">🇸🇦</a>
+    <a href="#contact" class="btn-nav">Kontakt</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <video autoplay muted loop class="bg-video">
+    <source src="bilder/hero.mp4" type="video/mp4">
+  </video>
+  <div class="overlay"></div>
+  <div class="hero-content">
+    <h1>Exklusivt marockanskt hantverk</h1>
+    <a href="#contact" class="btn">Få offert</a>
+  </div>
+</section>
+
+<section class="trust">
+  <div>★★★★★</div>
+  <div>10+ år erfarenhet</div>
+  <div>Sverige</div>
+</section>
+
+<section class="project-filters">
+  <button class="filter-btn active" data-category="Alla">Alla</button>
+  <button class="filter-btn" data-category="Zellij">Zellij</button>
+  <button class="filter-btn" data-category="Tadelakt">Tadelakt</button>
+  <button class="filter-btn" data-category="Badrum">Badrum</button>
+</section>
+
+<section class="live-projects">
+  <h2>Mina projekt</h2>
+
+  <div class="grid">
+    <!-- Projekt 1 -->
+    <div class="project-card" data-category="Zellij">
+      <h3>Zellij Badrum</h3>
+      <div class="slider-container">
+        <img src="bilder/before1.jpg">
+        <img src="bilder/after1.jpg" class="after">
+        <input type="range" min="0" max="100" value="50" class="slider">
+      </div>
+    </div>
+
+    <!-- Projekt 2 -->
+    <div class="project-card" data-category="Tadelakt">
+      <h3>Tadelakt Kök</h3>
+      <div class="slider-container">
+        <img src="bilder/before2.jpg">
+        <img src="bilder/after2.jpg" class="after">
+        <input type="range" min="0" max="100" value="50" class="slider">
+      </div>
+    </div>
+
+    <!-- Projekt 3 -->
+    <div class="project-card" data-category="Badrum">
+      <h3>Badrum Deluxe</h3>
+      <div class="slider-container">
+        <img src="bilder/before3.jpg">
+        <img src="bilder/after3.jpg" class="after">
+        <input type="range" min="0" max="100" value="50" class="slider">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Kontakt</h2>
+  <a href="contact.html" class="btn">Kontaktformulär</a>
+  <a href="https://wa.me/46764516379" class="btn whatsapp">WhatsApp</a>
+</section>
+
+<script>
+/* Before/After slider */
+document.querySelectorAll('.slider').forEach(slider => {
+  const after = slider.parentElement.querySelector('.after');
+  slider.addEventListener('input', function() {
+    after.style.width = this.value + '%';
+  });
+});
+
+/* Filterknappar */
+const filterBtns = document.querySelectorAll('.filter-btn');
+const projects = document.querySelectorAll('.project-card');
+
+filterBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    filterBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const category = btn.dataset.category;
+    projects.forEach(p => {
+      if (category === 'Alla' || p.dataset.category === category) {
+        p.style.display = 'block';
+      } else {
+        p.style.display = 'none';
+      }
+    });
+  });
+});
+</script>
+
+</body>
+</html>
